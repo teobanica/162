@@ -1,0 +1,9 @@
+First four primes: 311 479 719 839
+Class 311 count 3466
+Class 479 count 3484
+Class 551 count 3481
+Class 671 count 3464
+Class 719 count 3421
+Class 839 count 3452
+Total 20768 by independent Euler tests and sieve.
+Orientation checks for every even size from 2 to 14.

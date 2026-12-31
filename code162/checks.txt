@@ -1,0 +1,9 @@
+MATCH integral4
+MATCH arithmetic5
+MATCH links4
+MATCH compact
+MATCH easiness-first
+MATCH centroid
+MATCH splitting
+MATCH records
+PASS on 8 programs.

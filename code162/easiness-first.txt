@@ -1,0 +1,13 @@
+a = 8  primes = [3, 19]
+  c = 1  minus = 00
+  c = 3  minus = 10
+a = 692  primes = [3, 19, 31, 271]
+  c = 1  minus = 0000
+  c = 3  minus = 1000
+  c = 19  minus = 0100
+  c = 31  minus = 0010
+  c = 57  minus = 1100
+  c = 93  minus = 1010
+  c = 589  minus = 0110
+  c = 1767  minus = 1110
+Families: 142  Models: 296  Brackets: 4440

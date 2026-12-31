@@ -1,0 +1,4 @@
+D ramified at [3, 7] support(2,21) [2, 3]
+Cleared local norm equations verified modulo 3^50 and 2^80
+Forced support of (lambda,37) would have odd size, namely {2}
+Parity quotient cardinalities checked for 54 choices through s=12

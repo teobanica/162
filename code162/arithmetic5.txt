@@ -1,0 +1,3 @@
+Quaternion lines: four Hilbert supports, unique odd local pattern
+F3(t): two nonsquare residues; integral classes selected = 1 of 2
+Direct and compressed dimensions agree: 2560 tables plus 3 examples

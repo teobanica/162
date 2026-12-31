@@ -1,0 +1,2 @@
+Binary systems checked: 1024
+Observed quotient sizes: [1, 2, 4, 8]

@@ -1,0 +1,6 @@
+a = 8  R = [3, 19]  models: 2  distinct anisotropy patterns: 2
+a = 20  R = [3, 131]  models: 2  distinct anisotropy patterns: 2
+a = 44  R = [3, 643]  models: 2  distinct anisotropy patterns: 2
+a = 52  R = [3, 31]  models: 2  distinct anisotropy patterns: 2
+a = 692  R = [3, 19, 31, 271]  models: 8  distinct anisotropy patterns: 8
+16 models: centroid Q(sqrt 7), one anisotropic ideal at each prime of R, pattern = indicator of U up to complement
